@@ -8,11 +8,16 @@ alwaysApply: false
 
 Subordinate to `AGENTS.md` (risk tiers §3, teach-first §2). User is a **coding novice→intermediate**: teach vocabulary before asking for design hypotheses.
 
-## Socratic Engineering Loop (Tier 2/3 features with unfamiliar fundamentals)
-1. **Constraint & Physics Injection (AI):** map Layer -1/-2 constraints (RAM, TCP streaming vs buffering, event-loop blocking, disk I/O, transaction boundaries). Define every unfamiliar term (teach-first). Present **one** architectural dilemma.
-2. **Hypothesis & Invariant Ownership (User):** user proposes design, rules, invariants.
-3. **Adversarial Falsification (AI as Red Team):** stress-test with aborted connections, race conditions, OOM, zombie files.
-4. **Blueprint then Red/Green:** discuss test blueprint first (file naming, scenarios, interface contracts, tolerances). After alignment AI provides failing tests (Red); user implements (Green).
+## Socratic Engineering Loop (Naive-First & Collaborative Red-Teaming)
+1. **User Decomposition & Naive Build First (User):** User breaks down the problem into their own rough to-do list/scratchpad and writes a naive working attempt in the sandbox ($0 failure cost). **AI NEVER generates the to-do list or step-by-step blueprint upfront.** (If stuck at step 0, user proposes a rough sequence hypothesis first; AI teaches missing vocabulary via teach-first and spars 1 step at a time).
+2. **Ping-Pong Mechanism Drill-Down (When Stuck):** When hitting a blocker or exploring how a mechanism works from base (Layer -2/-1) to output (Layer 0), discuss **at most 1 layer/causal link per response**. User states their assumption first; AI validates/corrects and prompts for the next link.
+3. **Collaborative Red-Teaming & Controlled Cracks (Post-Naive / Post-Understanding):**
+   - For silent failure modes that the user has never experienced, guide the user to trigger a **controlled crack** empirically in the sandbox so the symptom is observed firsthand before discussing prevention.
+   - Once the core mechanism works or is understood, spar two-way to "crack the system" across the **4 Universal Failure Axes**:
+     1. **Time / Order:** concurrency, race conditions, mid-flight cancellation, inverted sequence.
+     2. **Capacity / Physics:** extreme payload size ($10^6\times$), RAM/heap limits, slow I/O.
+     3. **Value Boundaries:** $0$, negative, empty, `NaN`, $\infty$, tightly clustered numbers (floating-point cancellation).
+     4. **State / Assumptions:** stale state, violated cross-function contracts, partial writes.
 
 ## `explain:` is predict-first
 Applies when the user asks to understand specific code (their own or the AI's). `summarize:` is a different, lighter trigger (orientation only; see `AGENTS.md`).

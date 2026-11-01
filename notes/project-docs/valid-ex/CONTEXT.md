@@ -3,7 +3,7 @@
 > **Status**: Active Architecture & Clean Slate Monorepo  
 > **Domain**: Analytical Chemistry Method Validation (ISO/IEC 17025 & EURACHEM Compliant)  
 > **Repo Structure**: Monorepo (`projects/valid-ex`) via `pnpm`  
-> **Architecture Decision Record**: [[notes/webdev/openapi-dan-api-contract|OpenAPI Specification (Design-First)]] | [[project-docs/valid-ex/ai-sparring/auth-schema-sparring|Auth Schema (Option 1)]] | [[project-docs/valid-ex/adr/0008-sample-row-export|ADR-0008 Sample-Row Schema]]
+> **Architecture Decision Record**: [[notes/webdev/openapi-dan-api-contract|OpenAPI Specification (Design-First)]] | [[auth-schema-sparring|Auth Schema (Option 1)]] | [[0008-sample-row-export|ADR-0008 Sample-Row Schema]]
 
 ---
 
@@ -42,12 +42,12 @@ graph TD
   - `packages/contracts/`: The `openapi.yaml` specification and generated shared types (`@valid-ex/contracts`).
 
 ### 3. Authentication & Database Schema (Option 1 - Pragmatic Single Table)
-- **Database**: Neon Serverless PostgreSQL via Drizzle ORM. Kueri transaksi memakai WebSocket pool `@neondatabase/serverless` (Invariant T4 dan T6). Skema tabel: [[project-docs/valid-ex/adr/0008-sample-row-export|ADR-0008]].
+- **Database**: Neon Serverless PostgreSQL via Drizzle ORM. Kueri transaksi memakai WebSocket pool `@neondatabase/serverless` (Invariant T4 dan T6). Skema tabel: [[0008-sample-row-export|ADR-0008]].
 - **Authentication Strategy**: Single `users` table with a PostgreSQL `CHECK` constraint:
   - Local Email/Password: `password_hash` is mandatory.
   - Google OAuth: `password_hash` is `NULL`, `auth_provider = 'google'`, `google_id` is unique.
   - Prevents *null password bypass* and *account takeover* via email collision.
-  - Full documentation: [[project-docs/valid-ex/ai-sparring/auth-schema-sparring|Auth Schema Sparring Record]]. CHECK diperketat di [[project-docs/valid-ex/adr/0008-sample-row-export|ADR-0008]]: akun `google` tidak boleh menyimpan `password_hash`, dan email disimpan lowercase.
+  - Full documentation: [[auth-schema-sparring|Auth Schema Sparring Record]]. CHECK diperketat di [[0008-sample-row-export|ADR-0008]]: akun `google` tidak boleh menyimpan `password_hash`, dan email disimpan lowercase.
 
 ### 4. Data Input & Parser: Dual-Mode Pasteable DataGrid
 - **Input Interface**: **Clipboard Pasteable DataGrid** (zero regex fragility; analysts directly paste cell blocks from Excel via `Ctrl+C` $\to$ `Ctrl+V`).
@@ -63,8 +63,8 @@ graph TD
   3. $\text{LOD}_{\text{instrument}} \le C_{\text{net}} < \text{LOQ}_{\text{instrument}} \implies$ **`"< [LOQ_method]"`** (analyte qualitatively detected, but numerical reporting is prohibited due to $\%RSD > 10\%$).
   4. $C_{\text{net}} \ge \text{LOQ}_{\text{instrument}} \implies$ **Valid Quantification**, solid sample concentration is calculated in $\text{mg/kg}$:
      $$\text{Conc (mg/kg)} = \frac{(C_{\text{sample}} - C_{\text{blank}}) \times V_{\text{flask}}\ (\text{mL}) \times dF}{W_{\text{sample}}\ (\text{g}) \times 1000}$$
-  - **Catatan**: gating 3-zona dilakukan di level larutan (`solutionConcUnit`). `LOQ_method` bersifat **per-sampel** (dari $V, dF, W$ sampel itu). Faktor `/1000` hanya valid untuk $\mu\text{g/L}$ (ppb); mesin hitung memakai tabel konversi dimensi eksplisit (anti-galat $1000\times$) — lihat [[project-docs/valid-ex/INVARIANTS|Invariant D3]].
-- **QC Acceptance Criteria (Governed, Versioned Profiles — [[project-docs/valid-ex/adr/0007-governed-qc-criteria-profiles|ADR-0007]])**:
+  - **Catatan**: gating 3-zona dilakukan di level larutan (`solutionConcUnit`). `LOQ_method` bersifat **per-sampel** (dari $V, dF, W$ sampel itu). Faktor `/1000` hanya valid untuk $\mu\text{g/L}$ (ppb); mesin hitung memakai tabel konversi dimensi eksplisit (anti-galat $1000\times$) — lihat [[INVARIANTS|Invariant D3]].
+- **QC Acceptance Criteria (Governed, Versioned Profiles — [[0007-governed-qc-criteria-profiles|ADR-0007]])**:
   - Kriteria QC **tidak di-hardcode**. Setiap batch mereferensikan `qcProfileId`; profil bernama, ber-versi, bersitasi `methodRef`, dan di-*snapshot* ke batch.
   - Struktur: per **analit** × per **tipe QC** (CCV / spike / duplo), dengan **band** rentang konsentrasi absolut. Kriteria flat = satu band catch-all.
   - **Profil default** (SOP Lab "QC CRITERIA CHECK" rev 1): $r \ge 0.995$; CCV recovery $90\% - 110\%$; Spike recovery $60\% - 115\%$; RPD $\le 25\%$.
@@ -84,13 +84,15 @@ graph TD
   - Initialize pnpm workspace (`packages/contracts`, `packages/math`); `apps/*` ditunda ke Milestone 4/5.
   - Implement TDD (Vitest) for analytical chemistry math modules: OLS regression (centered, anti-cancellation), residual $s_{y/x}$, LOD/LOQ, unit-aware solid quantification, 3-zone censoring, banded QC criteria resolver, dan soft-flag QC gating.
   - Ground-truth anchoring: Python stdlib `statistics`, NIST StRD (OLS), SOP lab (kriteria QC), file lab nyata (E2E).
-- [ ] **Milestone 3: Database Schema Setup & Drizzle ORM**
-  - Keputusan skema: [[project-docs/valid-ex/adr/0008-sample-row-export|ADR-0008]]. Tabel `users` (CHECK auth diperketat), `qc_criteria_profiles` (berversi, immutable), `calibrations` (kurva JSONB + `analytes text[]`), `sample_rows` (satu baris = satu sampel = satu file Excel; `lab_sample_id` opsional), dan `audit_logs`.
-  - Kode Drizzle + Neon masih menunggu. Transaksi gateway memakai WebSocket pool (`drizzle-orm/neon-serverless`), bukan driver `neon-http`. Sebelum kode itu, kontrak mendapat `labSampleId` opsional dan ekspor berpindah ke satu sampel.
+- [x] **Milestone 3: Database Schema Setup & Drizzle ORM (`@valid-ex/db`)**
+  - Implementasi skema 5 tabel sesuai [[0008-sample-row-export|ADR-0008]]: `users` (CHECK auth diperketat Invariant T5), `qc_criteria_profiles` (Composite PK `(id, version)`, immutable), `calibrations` (JSONB matrix payload + `analytes text[]` preserving column order), `sample_rows` (1 baris = 1 sampel = 1 file Excel, `ON DELETE CASCADE`, Partial Index `lab_sample_id`), dan `audit_logs` (append-only, berdiri bebas tanpa FK).
+  - Segel integritas ISO/IEC 17025 via trigger PL/pgSQL (`src/integrity.sql` & migrasi `0001_integrity_guards.sql`).
+  - Koneksi pooler WebSocket Neon (`drizzle-orm/neon-serverless` via `ws`) dan transaksi ACID `persistCalibrationBatch` & `deleteCalibration` (Invariant T4 & T6).
+  - Pengujian empiris 6 skenario uji dengan PGlite di memori (`vitest`) lulus 100%.
 - [ ] **Milestone 4: Gateway Implementation (Hono @ Vercel Serverless)**
   - Setup Hono API on Vercel with the Node.js adapter.
   - Integrate OpenAPI contract validation, JWT + Google OAuth, and ACID transactional persistence.
-  - Implement Server-Side Excel Generator via `exceljs`. Satu file = satu sampel ([[project-docs/valid-ex/adr/0008-sample-row-export|ADR-0008]]), plus kurva batch, baris blanko metode, dan baris induk bila ada.
+  - Implement Server-Side Excel Generator via `exceljs`. Satu file = satu sampel ([[0008-sample-row-export|ADR-0008]]), plus kurva batch, baris blanko metode, dan baris induk bila ada.
 - [ ] **Milestone 5: Frontend Implementation (React @ Vercel SPA)**
   - Setup Vite + React + TailwindCSS / UI component library.
   - Clipboard Pasteable DataGrid for calibration standards and sample batches.
