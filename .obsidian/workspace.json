@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "ENGINEERING_MANIFESTO.md",
+                "file": "notes/analytical_chemistry/gc-ms/gc-ms-learning-roadmap.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "ENGINEERING_MANIFESTO"
+              "title": "gc-ms-learning-roadmap"
             }
           }
         ]
@@ -193,6 +193,8 @@
   },
   "active": "e251261814d5c141",
   "lastOpenFiles": [
+    "notes/analytical_chemistry/gc-ms/gc-inlet-dan-liner-dynamics.md",
+    "ENGINEERING_MANIFESTO.md",
     "notes/project-docs/valid-ex/CONTEXT.md",
     "projects/valid-ex/apps/gateway/test/calibrations.test.ts",
     "projects/valid-ex/apps/gateway/src/routes/calibrations.ts",
@@ -200,7 +202,6 @@
     "notes/analytical_chemistry/icp-ms/mekanika-quadrupole-rf-dc.md",
     "notes/analytical_chemistry/gc-ms/gc-ms-learning-roadmap.md",
     "AGENTS.md",
-    "notes/analytical_chemistry/gc-ms/gc-inlet-dan-liner-dynamics.md",
     "notes/analytical_chemistry/gc-ms/Gas Chromatography and Mass Spectrometry_ A Practical Guide __ Introduction and History.pdf",
     "references/Instrumentations/GC-MS/Gas Chromatography and Mass Spectrometry_ A Practical Guide __ Introduction and History.pdf",
     "references/Instrumentations/GC-MS/Understanding Mass Spectra_ A Basic Approach_ Smith_Mass Spectra 2e.pdf",
