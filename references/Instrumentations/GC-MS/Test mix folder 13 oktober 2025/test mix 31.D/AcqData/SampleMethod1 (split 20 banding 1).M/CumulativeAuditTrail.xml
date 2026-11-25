@@ -1,0 +1,49 @@
+<?xml version="1.0" standalone="yes"?>
+<AuditTrailDataSet xmlns="http://tempuri.org/AuditTrailDataSet.xsd">
+  <AuditTrailEntry>
+    <ID>0</ID>
+    <ComputerName>DESKTOP-IONQAOR</ComputerName>
+    <User>DESKTOP-IONQAOR\admin</User>
+    <TimeStamp>2025-01-31T13:26:05.9288596+07:00</TimeStamp>
+    <Reason>none defined</Reason>
+    <Comment>Created New Method: SampleMethod1 (split 20 banding 1).m</Comment>
+  </AuditTrailEntry>
+  <AuditTrailEntry>
+    <ID>1</ID>
+    <ComputerName>DESKTOP-IONQAOR</ComputerName>
+    <User>system</User>
+    <TimeStamp>2025-01-31T13:27:37.0312133+07:00</TimeStamp>
+    <Reason>none defined</Reason>
+    <Comment>Updated the GC method settings for D:\MassHunter\GCMS\1\methods\SampleMethod1 (split 20 banding 1).m</Comment>
+  </AuditTrailEntry>
+  <LoggableModification>
+    <AuditLogEntryID>0</AuditLogEntryID>
+    <LoggableModificationID>0</LoggableModificationID>
+    <ChangeDescription>Initial Version</ChangeDescription>
+  </LoggableModification>
+  <LoggableModification>
+    <AuditLogEntryID>1</AuditLogEntryID>
+    <LoggableModificationID>1</LoggableModificationID>
+    <ChangeDescription>Front Inlet Mode changed: Splitless -&gt; Split.</ChangeDescription>
+  </LoggableModification>
+  <LoggableModification>
+    <AuditLogEntryID>1</AuditLogEntryID>
+    <LoggableModificationID>2</LoggableModificationID>
+    <ChangeDescription>Front Inlet Total Flow changed: On 104 mL/min -&gt; On 24 mL/min.</ChangeDescription>
+  </LoggableModification>
+  <LoggableModification>
+    <AuditLogEntryID>1</AuditLogEntryID>
+    <LoggableModificationID>3</LoggableModificationID>
+    <ChangeDescription>Front Inlet Split Ratio added. 20:1</ChangeDescription>
+  </LoggableModification>
+  <LoggableModification>
+    <AuditLogEntryID>1</AuditLogEntryID>
+    <LoggableModificationID>4</LoggableModificationID>
+    <ChangeDescription>Front Inlet Split Flow added. 20:1</ChangeDescription>
+  </LoggableModification>
+  <LoggableModification>
+    <AuditLogEntryID>1</AuditLogEntryID>
+    <LoggableModificationID>5</LoggableModificationID>
+    <ChangeDescription>Front Inlet Purge Flow to Split Vent deleted.</ChangeDescription>
+  </LoggableModification>
+</AuditTrailDataSet>

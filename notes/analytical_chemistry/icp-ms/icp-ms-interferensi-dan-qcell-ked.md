@@ -55,13 +55,13 @@ Jika suatu atom kehilangan dua elektron di plasma, nilai $z = 2$, sehingga massa
 
 Pelarut ($H_2O$), asam digesti ($HNO_3, HCl$), dan gas plasma ($Ar$) bergabung membentuk ion molekuler pengganggu yang massanya persis sama dengan analit:
 
-| Elemen Analit Target ($m/z$) | Pengganggu Poliatomik | Sumber Utama Matriks |
-| :--- | :--- | :--- |
-| **$^{56}\text{Fe}^+$** ($56$) | $^{40}\text{Ar}^{16}\text{O}^+$ | Plasma Argon + Pelarut Air |
-| **$^{52}\text{Cr}^+$** ($52$) | $^{40}\text{Ar}^{12}\text{C}^+$ | Plasma Argon + Matriks Organik/Karbon |
-| **$^{75}\text{As}^+$** ($75$) | $^{40}\text{Ar}^{35}\text{Cl}^+$ | Plasma Argon + Asam Klorida ($HCl$) |
-| **$^{51}\text{V}^+$** ($51$) | $^{35}\text{Cl}^{16}\text{O}^+$ | Asam Klorida ($HCl$) + Air |
-| **$^{39}\text{K}^+$** ($39$) | $^{38}\text{Ar}^{1}\text{H}^+$ | Plasma Argon + Pelarut Air |
+| Elemen Analit Target ($m/z$)  | Pengganggu Poliatomik            | Sumber Utama Matriks                  |
+| :---------------------------- | :------------------------------- | :------------------------------------ |
+| **$^{56}\text{Fe}^+$** ($56$) | $^{40}\text{Ar}^{16}\text{O}^+$  | Plasma Argon + Pelarut Air            |
+| **$^{52}\text{Cr}^+$** ($52$) | $^{40}\text{Ar}^{12}\text{C}^+$  | Plasma Argon + Matriks Organik/Karbon |
+| **$^{75}\text{As}^+$** ($75$) | $^{40}\text{Ar}^{35}\text{Cl}^+$ | Plasma Argon + Asam Klorida ($HCl$)   |
+| **$^{51}\text{V}^+$** ($51$)  | $^{35}\text{Cl}^{16}\text{O}^+$  | Asam Klorida ($HCl$) + Air            |
+| **$^{39}\text{K}^+$** ($39$)  | $^{38}\text{Ar}^{1}\text{H}^+$   | Plasma Argon + Pelarut Air            |
 
 > [!CAUTION]
 > **Dampak pada Kuantifikasi:** Tanpa eliminasi, sinyal poliatomik menghasilkan **positif palsu (*false positive*)** pada blanko, dan derau tembakan (*Poisson shot noise* $\sigma \propto \sqrt{N}$) akan melipatgandakan nilai deviasi standar blanko sehingga merusak batas deteksi (LOD).

@@ -1,0 +1,6 @@
+﻿Name LastDataFile
+  LastDataPath$ = "D:\MassHunter\GCMS\1\data\2025\September\September 30th\" 
+  LastDataFile$ = "Test mix 32.D" 
+  LastDataSize  = 5906689
+  remove LastDataFile
+  return

@@ -198,3 +198,31 @@ KONDISI BACKFLASH (Ledakan Uap > Kapasitas Liner):
 1. **Turunkan Volume Injeksi:** Injeksi 0.5 µL alih-alih 1.0 atau 2.0 µL jika menggunakan pelarut ekspansi tinggi (Asetonitril/Metanol).
 2. **Ganti Pelarut Rekonstitusi:** Lakukan *solvent exchange* ke pelarut dengan BM tinggi dan densitas rendah (seperti n-Heksana, Etil Asetat, atau Iso-oktana).
 3. **Gunakan Mode *Pulsed Splitless*:** Modul EPC diinstruksikan menaikkan tekanan inlet ke 30–40 psi secara temporal selama 0.5–1.0 menit saat injeksi berlangsung. Tekanan tinggi ini memadatkan volume uap gas ($V \propto 1/P$) agar tetap muat di dalam ruang liner.
+
+---
+
+## 6. Jalur Gas Pembawa, Filter Perangkap (*Traps*) & Mode Split/Splitless (Tonggak 2.1–2.2)
+
+### A. Kemurnian Gas Pembawa & Tiga Filter Perangkap (2.1)
+1. **Spesifikasi Gas & Pipa:** Gas pembawa Helium wajib ber kemurnian sangat tinggi ($99{,}999\text{--}99{,}9999\%$ / UHP Grade 6.0), disalurkan lewat pipa tembaga khusus (*heat-treated 1/8-inch copper tubing*)—bukan selang plastik yang permeabel oksigen/kelembaban (*Sparkman dkk., 2011, hlm. 61, 494*).
+2. **Rangkaian Tiga Perangkap (*Traps*):** Sebelum masuk ke modul EPC 8890, gas melewati perangkap **Hidrokarbon**, **Kelembaban (*Moisture*)**, dan **Oksigen (*Oxygen*)** (*Agilent Fundamentals, hlm. 12; Sparkman dkk., 2011, hlm. 61*).
+   * **Bahaya $\text{O}_2$ & $\text{H}_2\text{O}$:** Oksigen (bahkan kontaminan jejak $> 1\text{ ppm}$ `[General Concept / Page Unverified]`) yang masuk saat kolom dipanaskan di atas $> 200^\circ\text{C}$ mengoksidasi rantai polimer fase diam secara permanen—memicu *column bleed* berat dan memperpendek umur kolom, terutama pada kolom fase polar (*Sparkman dkk., 2011, hlm. 31, 54, 139*).
+3. **Kontrol EPC:** Mode *Constant Flow* menaikkan tekanan kepala secara dinamis saat viskositas gas naik sepanjang *oven ramp* (dibahas tuntas di [[capillary-column-dan-van-deemter]]).
+
+### B. Mekanika Split vs Splitless & Ragam Desain Liner (2.2)
+
+| Parameter | **Split Mode** | **Splitless Mode** | Catatan untuk Skrining Kualitatif (8890 / 5977C) |
+| :--- | :--- | :--- | :--- |
+| **Status *Split Valve*** | **Terbuka** sepanjang *run* | **Tertutup** saat injeksi, lalu **dibuka** pada *purge time* ($0{,}5\text{--}1{,}0\text{ menit}$) | Pada *splitless*, waktu buka *purge* terlalu cepat menghilangkan analit; terlalu lambat membuat puncak pelarut berekor menutupi analit awal (*Sparkman dkk., 2011, hlm. 20–21*). |
+| **Rasio / Fokus** | $\text{Split Ratio} = \frac{\text{Column Flow} + \text{Vent Flow}}{\text{Column Flow}}$ (tipikal $10:1\text{ s.d. }400:1$) | Mengandalkan *Solvent Effect* (suhu awal oven $10\text{--}20^\circ\text{C}$ di bawah titik didih pelarut) & *Cold Trapping* | *Split* dipakai untuk sampel pekat (melindungi kolom dari *overloading* & analit labil termal karena waktu tinggal di liner sangat singkat, *hlm. 18–19*). *Splitless* untuk analit encer/runut (*hlm. 18*). |
+| **Geometri *Liner*** | Umumnya $4\text{ mm}$ i.d. dengan *glass frit/cup* pencampur atau *glass/quartz wool* | Umumnya $2\text{ mm}$ atau $0{,}5\text{ mm}$ i.d.; atau desain *Single/Double Taper (Gooseneck)* `[General Concept / Page Unverified]` | *Glass wool* menahan partikulat non-volatil dari matriks kotor dan membantu homogenisasi penguapan; *taper* memandu uap langsung ke mulut kolom (*hlm. 22–24*). |
+
+* **Deaktivasi Liner & *Septum Purge*:**
+  * *Liner* kaca wajib dideaktivasi (*silanized*) untuk menutup situs aktif silanol ($\text{Si-OH}$) agar senyawa polar tidak teradsorpsi (*tailing*) atau terurai di permukaan panas (*hlm. 23, 496–497*).
+  * Aliran *Septum Purge* ($\sim 2\text{--}4\text{ mL/min}$, *hlm. 496*) terus menyapu sisi bawah septum silikon agar uap *bleed* siloksan ($m/z\ 73$) dan serpihan septum tidak masuk ke kolom.
+
+---
+
+## 7. Referensi Tambahan Terverifikasi (2.1–2.2)
+1. **Sparkman, O. D., Penton, Z. E., & Kitson, F. G.** (2011). *Gas Chromatography and Mass Spectrometry: A Practical Guide*, hlm. 18–24, 31–33, 54, 61, 494–498 [PDF hlm. 21–27, 34–36, 57, 64, 475–479].
+2. **Agilent Technologies.** *Fundamentals of Gas Chromatography* (Manual G1176-90000), hlm. 12 & 18–23.

@@ -1,0 +1,1074 @@
+﻿D:\MassHunter\GCMS\1\METHODS\DEFAULT.M\Audit.txt 
+Created Tue Jun 03 16:52:41 2014
+
+
+ Modified : Tue Jun 03 16:52:41 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jun 03 16:55:33 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jun 03 17:23:41 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 10:20:54 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 10:21:44 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 10:29:36 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 10:45:04 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:14:13 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:14:37 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:17:55 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:18:08 2014
+ Event    : Save Method
+ Message  : Save Method D:\MassHunter\GCMS\1\METHODS\DEFAULT.M from Instrument Control.
+ Why      : DA Edit Method 
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:18:10 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:18:12 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:18:25 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:20:41 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:20:53 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:24:59 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:41:56 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 04 11:42:38 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\METHODS\DEFAULT.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 05 11:12:35 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\TRIAL.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Jun 06 09:13:41 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Weekend.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Jun 06 12:56:47 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\FAME.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 12 11:36:28 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Standar Metode.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 12 11:38:22 2014
+ Event    : Save Method
+ Message  : Save Method D:\MassHunter\GCMS\1\methods\Standar Metode.m from Instrument Control.
+ Why      : DA Edit Method 
+ Severity : 1
+
+
+ Modified : Thu Jun 12 11:38:25 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Standar Metode.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 12 11:40:30 2014
+ Event    : Save Method
+ Message  : Save Method D:\MassHunter\GCMS\1\methods\Standar Metode.m from Instrument Control.
+ Why      : DA Edit Method 
+ Severity : 1
+
+
+ Modified : Thu Jun 12 11:40:34 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Standar Metode.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 12 15:30:26 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Standar Metode_1washingvial.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon Jun 16 11:40:16 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Standar Metode.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jun 24 10:51:15 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Standar Metode.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jun 24 12:30:20 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jun 24 13:42:06 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod2.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Aug 26 09:04:35 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Aug 26 09:06:18 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Aug 26 10:32:24 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Aug 26 16:17:43 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Aug 26 17:01:13 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 27 09:59:56 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 27 13:29:18 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 27 13:29:31 2014
+ Event    : Save Method
+ Message  : Save Method D:\MassHunter\GCMS\1\methods\SampleMethod1.M from Instrument Control.
+ Why      : DA Edit Method 
+ Severity : 1
+
+
+ Modified : Wed Aug 27 13:29:33 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 27 13:30:06 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 27 16:11:37 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 27 16:12:01 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Aug 28 08:50:01 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 29 08:42:56 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 29 08:44:42 2014
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Apr 30 07:41:53 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed May 06 16:21:00 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed May 13 10:00:56 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed May 13 10:39:58 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon May 18 16:37:40 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue May 19 07:26:08 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu May 28 18:58:28 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 04 20:17:45 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 11 07:37:17 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 11 08:28:04 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 11 08:29:21 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon Jun 22 11:27:39 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jun 24 12:49:21 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jun 25 07:30:19 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jun 30 08:33:45 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jun 30 18:11:25 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jun 30 19:32:20 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jul 01 12:21:15 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Jul 01 13:11:08 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jul 02 10:26:17 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jul 02 13:34:01 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jul 02 15:44:37 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Aug 06 14:32:09 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 07 08:35:59 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 07 08:37:46 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 07 08:39:20 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 07 08:41:58 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 07 08:46:55 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 07 09:12:12 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 07 11:52:26 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 12 11:38:24 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 12 14:10:45 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 12 15:38:20 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 19 08:28:15 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Aug 20 18:10:41 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Aug 20 18:54:39 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 21 12:56:47 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Aug 27 10:55:57 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Aug 27 12:54:06 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 28 11:29:57 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Aug 28 15:07:11 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Sep 01 14:17:01 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Sep 15 14:33:29 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Sep 15 14:33:42 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Oct 08 16:31:29 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Oct 08 16:32:34 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Oct 08 18:49:06 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon Oct 19 17:13:09 2015
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Jan 22 10:59:38 2016
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Jan 22 11:00:00 2016
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Jan 22 13:21:38 2016
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Feb 02 15:07:36 2016
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Apr 01 13:52:49 2016
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Sep 21 11:55:27 2016
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Oct 25 09:06:49 2016
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Feb 02 09:39:51 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Feb 02 09:40:27 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Feb 02 09:41:30 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Mar 22 09:51:22 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Apr 27 15:16:21 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon Jun 12 13:14:52 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon Jun 12 13:15:22 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jul 18 09:53:14 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Sep 06 15:20:10 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\isobutanol HS.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Oct 05 10:38:38 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Gaharu.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Oct 10 14:24:06 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Oct 12 13:46:32 2017
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon Jan 29 12:03:14 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Ptalate11.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Feb 13 06:20:21 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Carotene 1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Mar 22 19:11:27 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Biooil.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Mar 28 09:12:29 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Mar 28 10:54:20 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Mar 28 13:53:41 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Apr 03 08:25:40 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1 split.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue May 08 09:19:02 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Residual Solvent.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri May 11 11:59:43 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1split15.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Aug 15 11:55:50 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Sep 20 07:59:31 2018
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Ethanol.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Sep 12 14:21:53 2019
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1Copy.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Feb 04 08:48:58 2020
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Feb 04 09:39:11 2020
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\Berca Flavor.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Feb 14 09:34:22 2020
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1delay 3.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Sep 02 11:50:34 2020
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon Sep 07 14:22:33 2020
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Sep 24 08:24:06 2020
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Sep 24 08:37:31 2020
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Oct 01 08:30:22 2020
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Dec 03 09:24:27 2020
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed May 18 09:14:51 2022
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Oct 14 04:45:36 2022
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod toluene.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed Mar 01 15:17:28 2023
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\FAME Trial.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Mar 03 14:21:26 2023
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1 DB-Wax.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon Apr 17 07:43:49 2023
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1(ID 87254).m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed May 03 09:44:01 2023
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon May 08 08:39:01 2023
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1delay6.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Wed May 10 13:07:02 2023
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\ANT 9.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Mon May 22 13:54:52 2023
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1delay5.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue May 30 12:13:36 2023
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1(PVO).m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jul 04 16:22:46 2024
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod12024.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Thu Jul 04 16:23:29 2024
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod12024.M
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Sep 27 13:13:56 2024
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\BTX.m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Jan 31 13:26:03 2025
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1 (split 20 banding 1).m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Jan 31 13:27:35 2025
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1 (split 20 banding 1).m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Jan 31 13:27:57 2025
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1 (split 20 banding 1).m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Fri Jan 31 14:03:11 2025
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1 (split 10 banding 1).m
+ Why      : Instrument Control method save
+ Severity : 1
+
+
+ Modified : Tue Jul 29 11:03:23 2025
+ Event    : Save Method
+ Message  : Save Method to D:\MassHunter\GCMS\1\methods\SampleMethod1 (split 30 banding 1).m
+ Why      : Instrument Control method save
+ Severity : 1
+

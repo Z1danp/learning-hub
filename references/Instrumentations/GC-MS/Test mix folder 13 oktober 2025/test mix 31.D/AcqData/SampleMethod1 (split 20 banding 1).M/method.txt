@@ -1,0 +1,17 @@
+﻿Additional Information for Standar Metode.m
+File created Thu Jun 12 11:36:28 2014
+
+Method : D:\MassHunter\GCMS\1\methods\default.m
+Renamed: D:\MassHunter\GCMS\1\methods\Standar Metode.m
+Thu Jun 12 11:36:28 2014
+-----------------------------------------
+
+Method : D:\MassHunter\GCMS\1\methods\Standar Metode.m
+Renamed: D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+Tue Jun 24 12:30:20 2014
+-----------------------------------------
+
+Method : D:\MassHunter\GCMS\1\methods\SampleMethod1.m
+Renamed: D:\MassHunter\GCMS\1\methods\SampleMethod1 (split 20 banding 1).m
+Fri Jan 31 13:26:04 2025
+-----------------------------------------

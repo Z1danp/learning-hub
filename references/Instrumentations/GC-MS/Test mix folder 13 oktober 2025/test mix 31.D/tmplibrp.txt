@@ -1,0 +1,97 @@
+                                        Library Search Report
+
+  Data Path : D:\MassHunter\GCMS\1\data\2025\October\October 13th\
+  Data File : test mix 31.D                                       
+  Acq On    : 13 Oct 2025  12:36
+  Operator  : Andrean dan FY
+  Sample    : test mix 31
+  Misc      :  
+  ALS Vial  : 2   Sample Multiplier: 1
+
+  Search Libraries:   D:\MassHunter\Library\NIST20.L    Minimum Quality:   0
+
+  Unknown Spectrum:   Apex
+  Integration Events: ChemStation Integrator - autoint1.e
+
+Pk#     RT  Area%          Library/ID                 Ref#     CAS#   Qual
+_____________________________________________________________________________
+  1   5.516  4.25 D:\MassHunter\Library\NIST20.L
+                 Nonane                              14521 000111-84-2 95
+                 Nonane                              14520 000111-84-2 95
+                 Nonane                              14523 000111-84-2 95
+ 
+  2   7.157  8.82 D:\MassHunter\Library\NIST20.L
+                 Decane                              22067 000124-18-5 95
+                 Decane                              22069 000124-18-5 95
+                 Decane                              22066 000124-18-5 91
+ 
+  3   8.759  5.28 D:\MassHunter\Library\NIST20.L
+                 Undecane                            33080 001120-21-4 95
+                 Undecane                            33079 001120-21-4 94
+                 Undecane                            33077 001120-21-4 94
+ 
+  4  10.284  5.85 D:\MassHunter\Library\NIST20.L
+                 Dodecane                            45478 000112-40-3 96
+                 Dodecane                            45479 000112-40-3 95
+                 Dodecane                            45480 000112-40-3 93
+ 
+  5  11.721  5.63 D:\MassHunter\Library\NIST20.L
+                 Tridecane                           59028 000629-50-5 96
+                 Tridecane                           59026 000629-50-5 96
+                 Tridecane                           59029 000629-50-5 94
+ 
+  6  13.075  5.38 D:\MassHunter\Library\NIST20.L
+                 Tetradecane                         74005 000629-59-4 98
+                 Tetradecane                         74004 000629-59-4 95
+                 Tetradecane                         74006 000629-59-4 95
+ 
+  7  14.352  5.70 D:\MassHunter\Library\NIST20.L
+                 Pentadecane                         90189 000629-62-9 94
+                 Tetradecane                         74004 000629-59-4 91
+                 Heptadecane                        123959 000629-78-7 91
+ 
+  8  15.563  6.20 D:\MassHunter\Library\NIST20.L
+                 Hexadecane                         107219 000544-76-3 98
+                 Hexadecane                         107218 000544-76-3 96
+                 Hexadecane                         107216 000544-76-3 96
+ 
+  9  16.710  6.08 D:\MassHunter\Library\NIST20.L
+                 Heptadecane                        123960 000629-78-7 99
+                 Heptadecane                        123958 000629-78-7 98
+                 Heptadecane                        123959 000629-78-7 96
+ 
+ 10  17.799  6.17 D:\MassHunter\Library\NIST20.L
+                 Octadecane                         141057 000593-45-3 97
+                 Octadecane                         141056 000593-45-3 93
+                 Heneicosane                        194590 000629-94-7 91
+ 
+ 11  18.838  6.20 D:\MassHunter\Library\NIST20.L
+                 Nonadecane                         158600 000629-92-5 96
+                 Nonadecane                         158598 000629-92-5 96
+                 Nonadecane                         158597 000629-92-5 93
+ 
+ 12  19.829 10.47 D:\MassHunter\Library\NIST20.L
+                 Eicosane                           176384 000112-95-8 99
+                 Eicosane                           176385 000112-95-8 97
+                 Heptadecane                        123958 000629-78-7 94
+ 
+ 13  20.776  6.24 D:\MassHunter\Library\NIST20.L
+                 Heneicosane                        194590 000629-94-7 99
+                 Heneicosane                        194588 000629-94-7 93
+                 Eicosane                           176384 000112-95-8 91
+ 
+ 14  21.683  6.12 D:\MassHunter\Library\NIST20.L
+                 4-Methylheneicosane                212284 025117-29-7 94
+                 Eicosane                           176384 000112-95-8 91
+                 Docosane                           212282 000629-97-0 91
+ 
+ 15  22.553  5.82 D:\MassHunter\Library\NIST20.L
+                 Eicosane                           176385 000112-95-8 95
+                 Eicosane                           176384 000112-95-8 91
+                 Octadecane, 1-iodo-                287348 000629-93-6 91
+ 
+ 16  23.388  5.78 D:\MassHunter\Library\NIST20.L
+                 Tetracosane                        246483 000646-31-1 98
+                 Tetracosane                        246481 000646-31-1 94
+                 Hexadecane, 2,6,10,14-tetramethyl- 176407 000638-36-8 93
+ 
