@@ -81,7 +81,6 @@ flowchart TD
 ## 🏛️ 5 Tonggak Utama Pembelajaran (The 5 Milestones)
 
 ---
-
 ### 📍 Tonggak 1: First Principles & Trajektori Analit (Vial $\to$ Kromatogram)
 *Memahami hukum termodinamika fasa, kinetika transport, dan fisika kuantum ionisasi yang mengatur pergerakan analit.*
 
@@ -106,7 +105,7 @@ flowchart TD
     $$\Phi(x, y, t) = \frac{U + V \cos(\omega t)}{r_0^2} (x^2 - y^2)$$
   - Satu pasang sumbu (DC $+$) bertindak sebagai *High-Pass Mass Filter* (ion ringan beresonansi dan menabrak elektroda positif), sementara pasangan tegak lurusnya (DC $-$) bertindak sebagai *Low-Pass Mass Filter* (ion berat lamban dan tertarik menabrak elektroda negatif). Titik temu kedua stabilitas meloloskan tepat satu nilai $m/z$ ke detektor.
 - [x] **1.6. Transduksi Sinyal: Dari Arus Elektron ke Format Kromatogram** *(Selesai didekonstruksi di [[hed-dan-electron-multiplier-detector]])*
-  - Konversi ion positif menjadi berkas elektron di HED (-10 kV) $\to$ Penggandaan kaskade di *Continuous Dynode Electron Multiplier* ($10^5 - 10^7$ gain).
+  - Konversi ion positif menjadi berkas elektron di HED (-10 kV `[General Concept / Page Unverified]`) $\to$ Penggandaan kaskade di *Continuous Dynode Electron Multiplier* ($10^5 - 10^7$ gain).
   - Pembedaan fundamental tampilan data:
     - **TIC (*Total Ion Chromatogram*):** Jumlah seluruh ion pada setiap satuan waktu.
     - **EIC (*Extracted Ion Chromatogram*):** Plot intensitas satu $m/z$ spesifik yang diekstraksi dari data Full Scan paska-akuisisi.
@@ -146,7 +145,7 @@ flowchart TD
   - Keunggulan batang elektroda hiperbolik kuarsa berlapis emas (*gold-coated quartz*) dibanding batang lingkaran logam: kestabilan ekspansi termal dan medan listrik murni non-distorsi.
   - Mengapa quadrupole Agilent dipanaskan secara konstan pada $150^\circ\text{–}200^\circ\text{C}$? Mencegah kondensasi analit atau kontaminan organik pada permukaan batang, menjaga kalibrasi massa tetap stabil selama berbulan-bulan.
 - [x] **2.7. Detektor HED & Electron Multiplier** *(Selesai didekonstruksi di [[hed-dan-electron-multiplier-detector]])*
-  - *High-Energy Dynode (HED):* Diletakkan *off-axis* terhadap sumbu lurus quadrupole. Ion positif ditarik oleh tegangan tinggi ($-10\text{ kV}$) dan menabrak dynode, melepaskan semburan elektron. Foton dan partikel netral lolos lurus tanpa menghasilkan sinyal *noise*.
+  - *High-Energy Dynode (HED):* Diletakkan *off-axis* terhadap sumbu lurus quadrupole. Ion positif ditarik oleh tegangan tinggi ($-10\text{ kV}$ `[General Concept / Page Unverified]`) dan menabrak dynode, melepaskan semburan elektron. Foton dan partikel netral lolos lurus tanpa menghasilkan sinyal *noise*.
   - *Electron Multiplier (Horn type):* Tabung kaca timbal dengan lapisan resistif dalam yang mengamplifikasi elektron hingga puluhan juta kali sebelum dibaca oleh rangkaian *electrometer*.
 
 ---
@@ -183,7 +182,7 @@ flowchart TD
   - Tanda-tanda wajib cuci source: hilangnya respon ion massa tinggi ($m/z\ 502$), repeller jenuh, puncak tailing parah pada analit uji polar.
   - Prosedur aman: *venting* instrumen, membongkar blok sumber ion (repeller, drawout plate, ion lenses).
   - Pembersihan abrasif komponen logam menggunakan pasta bubuk aluminium oksida ($Al_2O_3$) micron-grade.
-  - Rangkaian bilas dan sonikasi bertingkat: Air murni $18.2\text{ M}\Omega\cdot\text{cm} \to \text{Methanol} \to \text{Aseton} \to \text{Heksana}$ lalu dikeringkan di oven lab sebelum dipasang kembali.
+  - Rangkaian bilas dan sonikasi bertingkat: Air murni $18.2\text{ M}\Omega\cdot\text{cm} \to \text{Methanol} \to \text{Aseton} \to \text{Heksana}$ `[General Concept / Page Unverified]` lalu dikeringkan di oven lab sebelum dipasang kembali.
 
 ---
 
@@ -210,7 +209,7 @@ flowchart TD
 ### 📍 Tonggak 5: Dinamika Interferensi, Resolusi & Kuantifikasi Metrologis
 *Membedakan analit dari pengotor matriks, strategi SIM, serta penjaminan mutu data.*
 
-- [ ] **5.1. Interferensi Fisik & Kimiawi Khas GC-MS**
+- [x] **5.1. Interferensi Fisik & Kimiawi Khas GC-MS** *(Selesai didekonstruksi di [[interferensi-spektrum-dan-sim-ion-ratio]])*
   - **Septum & Column Bleed:** Pola ion siklik siloksan ($m/z\ 207, 281, 355, 429$). Membedakan degradasi normal kolom pada suhu tinggi vs kerusakan kolom akibat kontaminasi oksigen.
   - **Kontaminasi Plastisizer:** Puncak tajam atau baseline melayang dengan ion dominan $m/z\ 149$ (pecahan khas bis(2-ethylhexyl) phthalate dari botol plastik, sarung tangan nitril, atau pipet disposable).
   - **Inlet Thermal Breakdown:** Dekomposisi analit labil termal saat menyentuh logam panas atau kaca aktif di liner. Uji kelayakan inlet standar:
@@ -218,13 +217,13 @@ flowchart TD
     - Dekomposisi Endrin $\to$ Endrin Aldehyde + Endrin Ketone
     - Kriteria keberterimaan: total breakdown wajib $< 15\%$.
   - **Matrix Induced Chromatographic Enhancement (MICE):** Respon analit pada sampel riil tampak 50–200% lebih tinggi dibanding standar pelarut murni karena matriks kotor menutupi situs aktif silanol di liner.
-- [ ] **5.2. Strategi Akuisisi SIM (*Selected Ion Monitoring*) & Konfirmasi Identitas**
+- [x] **5.2. Strategi Akuisisi SIM (*Selected Ion Monitoring*) & Konfirmasi Identitas** *(Selesai didekonstruksi di [[interferensi-spektrum-dan-sim-ion-ratio]])*
   - Mengapa waktu retensi ($t_R$) saja tidak sah membuktikan identitas analit di GC-MS?
   - Aturan Pemilihan Ion:
     - **1 Quantifier Ion:** Pilih ion dengan kelimpahan tinggi dan terbebas dari tumpang tindih $m/z$ matriks.
     - **2–3 Qualifier Ions:** Ion pecahan khas untuk konfirmasi struktural.
   - **Ion Ratio Confirmation Criteria:** Rasio kelimpahan antar-ion qualifier terhadap quantifier pada sampel wajib cocok dengan standar acuan dalam rentang toleransi regulatori ($\le \pm 20\text{–}30\%$ sesuai pedoman EPA / SANTE).
-- [ ] **5.3. Metrologi Kuantifikasi & Koreksi Internal Standard (ISTD)**
+- [x] **5.3. Metrologi Kuantifikasi & Koreksi Internal Standard (ISTD)** *(Selesai didekonstruksi di [[interferensi-spektrum-dan-sim-ion-ratio]])*
   - Mengapa variasi injeksi mikro ($1\ \mu\text{L}$) manual atau autosampler memerlukan koreksi *Internal Standard*?
   - Kriteria pemilihan ISTD ideal: senyawa analog terdeuterasi (*isotope dilution*, misal Phenanthrene-$d_{10}$, Atrazine-$d_5$) yang memiliki sifat kimia dan retensi hampir identik namun terpisah secara massa ($m/z$).
   - Perhitungan Faktor Respon Relatif (*Relative Response Factor*, RRF):

@@ -4,6 +4,26 @@
     "type": "split",
     "children": [
       {
+        "id": "2c665a550309a5f4",
+        "type": "tabs",
+        "children": [
+          {
+            "id": "9d8f82922438eaa2",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "notes/analytical_chemistry/gc-ms/sample-prep-dan-derivatisasi-gc-ms.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "sample-prep-dan-derivatisasi-gc-ms"
+            }
+          }
+        ]
+      },
+      {
         "id": "bd755669f8657777",
         "type": "tabs",
         "children": [
@@ -22,7 +42,7 @@
             }
           },
           {
-            "id": "9d8f82922438eaa2",
+            "id": "19ad364b1e7e4c47",
             "type": "leaf",
             "state": {
               "type": "markdown",
@@ -70,7 +90,7 @@
             "state": {
               "type": "search",
               "state": {
-                "query": "",
+                "query": "hetp",
                 "matchingCase": false,
                 "explainSearch": false,
                 "collapseAll": false,
@@ -208,41 +228,48 @@
   },
   "active": "9d8f82922438eaa2",
   "lastOpenFiles": [
+    "notes/analytical_chemistry/gc-ms/inlet-maintenance-dan-column-trimming.md",
+    "notes/analytical_chemistry/gc-ms/gc-ms-learning-roadmap.md",
+    "notes/analytical_chemistry/gc-ms/hed-dan-electron-multiplier-detector.md",
+    "AGENTS.md",
+    "references/Instrumentations/GC-MS/pelat-teoritis-component.png",
+    "references/Instrumentations/GC-MS/pelat-teoritis-component.svg",
+    "references/Instrumentations/GC-MS/Column Interaction.png",
+    "references/Instrumentations/GC-MS/Screenshot 2026-12-03 111827.png",
+    "references/Instrumentations/GC-MS/hp5ms-ui-structure.png",
+    "references/Instrumentations/GC-MS/hp5ms-ui-structure.svg",
+    "notes/analytical_chemistry/gc-ms/interferensi-spektrum-dan-sim-ion-ratio.md",
+    "notes/analytical_chemistry/gc-ms/gc-inlet-dan-liner-dynamics.md",
+    "notes/analytical_chemistry/gc-ms/electron-ionization-physics.md",
+    "notes/analytical_chemistry/gc-ms/capillary-column-dan-van-deemter.md",
+    "notes/analytical_chemistry/gc-ms/diagnostik-peak-tailing-dan-baseline-naik.md",
+    "notes/analytical_chemistry/gc-ms/air-water-check-dan-autotune-diagnostics.md",
+    "notes/analytical_chemistry/gc-ms/split-splitless-solvent-focusing-dan-efek-matriks-pekat.md",
+    "notes/analytical_chemistry/gc-ms/sample-prep-dan-derivatisasi-gc-ms.md",
+    "notes/analytical_chemistry/gc-ms/sistem-vakum-dan-transfer-line.md",
+    "references/pengumuman-cpns-kemenimipas-ta-2026.pdf",
+    "references/PENGUMUMAN PENGADAAN PEGAWAI NEGERI SIPIL DI LINGKUNGAN KEMENTERIAN KELAUTAN DAN PERIKANAN TAHUN ANGGARAN 2026.pdf",
+    "references/Instrumentations/GC-MS/Fundamentals of Gas Chromatography_Agilent Handbook_29Okt2025.pdf",
+    "notes/analytical_chemistry/gc-ms/Materi PPT GCMS 10 Desember.canvas",
+    "references/Instrumentations/GC-MS/~$-BRIN- LKLKM-KM-017 Perawatan (GC Agilent 7890B tandem MSD 5977 A) (2).doc",
+    "notes/analytical_chemistry/gc-ms/Materi PPT 10 Des 2026.md",
     "notes/analytical_chemistry/icp-ms/microwave-acid-digestion-protocols.md",
     "notes/analytical_chemistry/icp-ms/mekanisme-ionisasi-analit-di-plasma.md",
     "notes/analytical_chemistry/icp-ms/ion-optics-and-space-charge.md",
     "notes/analytical_chemistry/icp-ms/interface-cones-and-vacuum-mechanics.md",
     "notes/analytical_chemistry/icp-ms/icp-ms-interferensi-dan-qcell-ked.md",
     "notes/analytical_chemistry/gc-ms/single-quadrupole-mathieu-mechanics.md",
-    "notes/analytical_chemistry/gc-ms/sistem-vakum-dan-transfer-line.md",
-    "notes/analytical_chemistry/gc-ms/air-water-check-dan-autotune-diagnostics.md",
     "references/Instrumentations/ICP-MS/~$Raw Data ICP-OES.xlsx",
     "references/Instrumentations/ICP-MS/~$Olah data ICP-OES.xlsx",
-    "notes/analytical_chemistry/gc-ms/sample-prep-dan-derivatisasi-gc-ms.md",
-    "notes/analytical_chemistry/gc-ms/capillary-column-dan-van-deemter.md",
-    "notes/analytical_chemistry/gc-ms/gc-ms-learning-roadmap.md",
-    "references/Instrumentations/GC-MS/~$-BRIN- LKLKM-KM-017 Perawatan (GC Agilent 7890B tandem MSD 5977 A) (2).doc",
-    "notes/analytical_chemistry/gc-ms/inlet-maintenance-dan-column-trimming.md",
     "references/Instrumentations/GC-MS/Understanding Mass Spectra_ A Basic Approach_ Smith_Mass Spectra 2e.pdf",
     "references/Instrumentations/GC-MS/tunning 23102026 (3).pdf",
     "references/Instrumentations/GC-MS/tunning 19062026 (6).pdf",
     "references/Instrumentations/GC-MS/Triple Quadropole GC-MS.pdf",
-    "references/Instrumentations/GC-MS/Fundamentals of Gas Chromatography_Agilent Handbook_29Okt2025.pdf",
-    "references/Instrumentations/GC-MS/Gas Chromatography and Mass Spectrometry_ A Practical Guide __ Introduction and History.pdf",
-    "notes/analytical_chemistry/gc-ms/gc-inlet-dan-liner-dynamics.md",
-    "notes/analytical_chemistry/gc-ms/electron-ionization-physics.md",
-    "notes/analytical_chemistry/gc-ms/hed-dan-electron-multiplier-detector.md",
-    "AGENTS.md",
-    "references/Instrumentations/GC-MS/tunning 23122025 (2).pdf",
     "ENGINEERING_MANIFESTO.md",
     "notes/project-docs/valid-ex/CONTEXT.md",
     "notes/analytical_chemistry/icp-ms/mekanika-quadrupole-rf-dc.md",
     "Excalidraw/Drawing 2026-10-20 19.12.56.excalidraw.md",
     "notes/analytical_chemistry/icp-ms/perbandingan-spektrometri-emisi-dan-massa.md",
-    "notes/analytical_chemistry/icp-ms/icp-ms-tuning-qc-dan-lab-sparring.md",
-    "notes/analytical_chemistry/icp-ms/sample-introduction-and-nebulization.md",
-    "notes/analytical_chemistry/icp-ms/icp-plasma-physics-and-saha-equation.md",
-    "notes/analytical_chemistry/icp-ms/electron-multiplier-detector.md",
     "projects/expense-tracker/apps/client/public/favicon.svg",
     "projects/expense-tracker/apps/client/public/icons.svg",
     "projects/expense-tracker/apps/client/dist/icons.svg",

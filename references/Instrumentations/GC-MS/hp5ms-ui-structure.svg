@@ -1,0 +1,111 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 540" width="1000" height="540" role="img" aria-labelledby="title desc">
+  <title id="title">Struktur Polimer (5%-Phenyl)-methylpolysiloxane</title>
+  <desc id="desc">Struktur unit berulang fasa diam kolom GC-MS Agilent J&amp;W HP-5ms UI: kopolimer acak 95% unit dimetilsiloksan dan 5% unit metilfenilsiloksan.</desc>
+
+  <defs>
+    <style>
+      .bg { fill: #ffffff; stroke: #e2e8f0; stroke-width: 2; }
+      .title { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; fill: #0f172a; }
+      .subtitle { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 15px; font-weight: 500; fill: #475569; }
+      .bond { stroke: #1e293b; stroke-width: 2.6; stroke-linecap: round; }
+      .bond-ar { stroke: #1e40af; stroke-width: 2.5; stroke-linecap: round; stroke-linejoin: round; }
+      .ring-fill { fill: #eff6ff; stroke: #1e40af; stroke-width: 2.5; stroke-linejoin: round; }
+      .bracket { fill: none; stroke: #334155; stroke-width: 2.6; stroke-linecap: square; stroke-linejoin: miter; }
+      .atom-si { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 26px; font-weight: 700; fill: #0f172a; }
+      .atom-o { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 26px; font-weight: 700; fill: #b91c1c; }
+      .atom-c { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 22px; font-weight: 600; fill: #0f172a; }
+      .sub-num { font-size: 15px; font-weight: 600; }
+      .poly-pct { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; fill: #0f172a; }
+      .poly-pct-ph { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 18px; font-weight: 700; fill: #1e40af; }
+      .ellipsis { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 24px; font-weight: 700; fill: #64748b; letter-spacing: 2px; }
+      .card-me { fill: #f8fafc; stroke: #cbd5e1; stroke-width: 1.5; }
+      .card-ph { fill: #eff6ff; stroke: #93c5fd; stroke-width: 1.5; }
+      .card-title-me { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 14.5px; font-weight: 700; fill: #0f172a; }
+      .card-desc-me { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #475569; }
+      .card-title-ph { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 14.5px; font-weight: 700; fill: #1e3a8a; }
+      .card-desc-ph { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #1d4ed8; }
+      .caption { font-family: 'Segoe UI', Arial, Helvetica, sans-serif; font-size: 12.5px; fill: #64748b; }
+    </style>
+  </defs>
+
+  <!-- Canvas -->
+  <rect x="1" y="1" width="998" height="538" rx="14" class="bg"/>
+
+  <!-- Header -->
+  <text x="500" y="42" text-anchor="middle" class="title">(5%-Phenyl)-methylpolysiloxane</text>
+  <text x="500" y="66" text-anchor="middle" class="subtitle">Struktur Unit Berulang Fasa Diam — Agilent J&amp;W HP-5ms UI (USP G27)</text>
+
+  <!-- Polymer Chain Horizontal Backbone (y = 265) -->
+  <!-- Left end to Si1 -->
+  <text x="90" y="272" text-anchor="end" class="ellipsis">···</text>
+  <line x1="100" y1="265" x2="212" y2="265" class="bond"/>
+
+  <!-- Si1 to O1 -->
+  <line x1="258" y1="265" x2="344" y2="265" class="bond"/>
+
+  <!-- O1 through ]95% and [5% to Si2 -->
+  <line x1="386" y1="265" x2="577" y2="265" class="bond"/>
+
+  <!-- Si2 to O2 -->
+  <line x1="623" y1="265" x2="709" y2="265" class="bond"/>
+
+  <!-- O2 through ]5% to right end -->
+  <line x1="751" y1="265" x2="885" y2="265" class="bond"/>
+  <text x="895" y="272" text-anchor="start" class="ellipsis">···</text>
+
+  <!-- UNIT 1: Dimethylsiloxane (95%) -->
+  <!-- Brackets Unit 1: x = 148..424, y = 96..376 -->
+  <polyline points="164,96 148,96 148,376 164,376" class="bracket"/>
+  <polyline points="408,96 424,96 424,376 408,376" class="bracket"/>
+  <text x="432" y="384" text-anchor="start" class="poly-pct">95%</text>
+
+  <!-- Si1 (x = 235, y = 265) -->
+  <text x="235" y="274" text-anchor="middle" class="atom-si">Si</text>
+
+  <!-- Si1 Top CH3 -->
+  <line x1="235" y1="242" x2="235" y2="184" class="bond"/>
+  <text x="227" y="176" text-anchor="start" class="atom-c">CH<tspan dy="5" class="sub-num">3</tspan></text>
+
+  <!-- Si1 Bottom CH3 -->
+  <line x1="235" y1="286" x2="235" y2="340" class="bond"/>
+  <text x="227" y="366" text-anchor="start" class="atom-c">CH<tspan dy="5" class="sub-num">3</tspan></text>
+
+  <!-- O1 (x = 365, y = 265) -->
+  <text x="365" y="274" text-anchor="middle" class="atom-o">O</text>
+
+  <!-- UNIT 2: Methylphenylsiloxane (5%) -->
+  <!-- Brackets Unit 2: x = 515..794, y = 96..376 -->
+  <polyline points="531,96 515,96 515,376 531,376" class="bracket"/>
+  <polyline points="778,96 794,96 794,376 778,376" class="bracket"/>
+  <text x="802" y="384" text-anchor="start" class="poly-pct-ph">5%</text>
+
+  <!-- Si2 (x = 600, y = 265) -->
+  <text x="600" y="274" text-anchor="middle" class="atom-si">Si</text>
+
+  <!-- Si2 Bottom CH3 -->
+  <line x1="600" y1="286" x2="600" y2="340" class="bond"/>
+  <text x="592" y="366" text-anchor="start" class="atom-c">CH<tspan dy="5" class="sub-num">3</tspan></text>
+
+  <!-- Si2 Top Phenyl Ring (center 600,158; R = 48 -> ipso C at 600,206) -->
+  <line x1="600" y1="242" x2="600" y2="206" class="bond"/>
+  <polygon points="600,206 641.57,182 641.57,134 600,110 558.43,134 558.43,182" class="ring-fill"/>
+  <!-- Kekule double bonds (0.80 radial scale toward center 600,158) -->
+  <line x1="600" y1="196.4" x2="633.26" y2="177.2" class="bond-ar"/>
+  <line x1="633.26" y1="138.8" x2="600" y2="119.6" class="bond-ar"/>
+  <line x1="566.74" y1="138.8" x2="566.74" y2="177.2" class="bond-ar"/>
+
+  <!-- O2 (x = 730, y = 265) -->
+  <text x="730" y="274" text-anchor="middle" class="atom-o">O</text>
+
+  <!-- Bottom Legend Cards -->
+  <rect x="131" y="408" width="310" height="58" rx="8" class="card-me"/>
+  <text x="286" y="431" text-anchor="middle" class="card-title-me">Unit Dimetilsiloksan (~95%)</text>
+  <text x="286" y="452" text-anchor="middle" class="card-desc-me">Dominan non-polar (pemisahan titik didih)</text>
+
+  <rect x="499" y="408" width="320" height="58" rx="8" class="card-ph"/>
+  <text x="659" y="431" text-anchor="middle" class="card-title-ph">Unit Metilfenilsiloksan (~5%)</text>
+  <text x="659" y="452" text-anchor="middle" class="card-desc-ph">Cincin fenil (–C₆H₅): interaksi π–π ringan</text>
+
+  <!-- Footer Note -->
+  <text x="500" y="505" text-anchor="middle" class="caption">Kopolimer acak (bonded &amp; cross-linked, teknologi deaktivasi Ultra Inert bersifat proprietary) | Ref: Skoog dkk. (2018), hlm. 735 &amp; spesifikasi Agilent HP-5ms UI</text>
+</svg>

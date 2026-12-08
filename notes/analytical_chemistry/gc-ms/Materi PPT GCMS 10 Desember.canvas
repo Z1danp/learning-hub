@@ -1,0 +1,11 @@
+{
+	"nodes":[
+		{"id":"6e55469f1ae51298","type":"text","text":"Metode Akuisisi (Full scan dan SIM)","x":-420,"y":-120,"width":250,"height":60},
+		{"id":"00bdec182147f946","type":"text","text":"Metode split dan splitless inlet","x":-213,"y":-30,"width":250,"height":70},
+		{"id":"2336a5365ef6f0a2","type":"text","text":"Berarti splitless ga cocok buat senyawa termolabil?","x":-20,"y":160,"width":250,"height":60},
+		{"id":"38be02a0cd011539","type":"text","text":"splitless:\nsolvent focusing --> suhu awal oven dibawah titik didih pelarut","x":-440,"y":190,"width":250,"height":138},
+		{"id":"97c2e13556f1e7b1","x":-213,"y":377,"width":250,"height":60,"type":"text","text":"Bahas split kayanya sekalian di bahas komponen inlet"},
+		{"id":"8ad0d777a2b0167d","x":-463,"y":437,"width":543,"height":183,"type":"text","text":"- `Split Ratio = (Column Flow + Vent Flow) / Column Flow`\n\nArtinya, pada aliran kolom `1 mL/min` dan _split vent_ `99 mL/min` (`total flow = 100 mL/min`), rasio `100:1` berarti hanya `1/100` (`1%`) uap sampel yang masuk ke kolom dan `99%` dibuang lewat _vent_"}
+	],
+	"edges":[]
+}

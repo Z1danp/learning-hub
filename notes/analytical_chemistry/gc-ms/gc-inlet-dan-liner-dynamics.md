@@ -218,11 +218,11 @@ KONDISI BACKFLASH (Ledakan Uap > Kapasitas Liner):
 | **Geometri *Liner*** | Umumnya $4\text{ mm}$ i.d. dengan *glass frit/cup* pencampur atau *glass/quartz wool* | Umumnya $2\text{ mm}$ atau $0{,}5\text{ mm}$ i.d.; atau desain *Single/Double Taper (Gooseneck)* `[General Concept / Page Unverified]` | *Glass wool* menahan partikulat non-volatil dari matriks kotor dan membantu homogenisasi penguapan; *taper* memandu uap langsung ke mulut kolom (*hlm. 22–24*). |
 
 * **Deaktivasi Liner & *Septum Purge*:**
-  * *Liner* kaca wajib dideaktivasi (*silanized*) untuk menutup situs aktif silanol ($\text{Si-OH}$) agar senyawa polar tidak teradsorpsi (*tailing*) atau terurai di permukaan panas (*hlm. 23, 496–497*).
-  * Aliran *Septum Purge* ($\sim 2\text{--}4\text{ mL/min}$, *hlm. 496*) terus menyapu sisi bawah septum silikon agar uap *bleed* siloksan ($m/z\ 73$) dan serpihan septum tidak masuk ke kolom.
+  * *Liner* kaca wajib dideaktivasi (*silanized*) untuk menutup situs aktif silanol ($\text{Si-OH}$) agar senyawa polar tidak teradsorpsi (*tailing*) atau terurai di permukaan panas (*hlm. 23, 497*).
+  * Aliran *Septum Purge* ($\sim 2\text{--}4\text{ mL/min}$, *hlm. 497*) terus menyapu sisi bawah septum silikon agar uap *bleed* siloksan ($m/z\ 73$) dan serpihan septum tidak masuk ke kolom.
 
 ---
 
 ## 7. Referensi Tambahan Terverifikasi (2.1–2.2)
-1. **Sparkman, O. D., Penton, Z. E., & Kitson, F. G.** (2011). *Gas Chromatography and Mass Spectrometry: A Practical Guide*, hlm. 18–24, 31–33, 54, 61, 494–498 [PDF hlm. 21–27, 34–36, 57, 64, 475–479].
+1. **Sparkman, O. D., Penton, Z. E., & Kitson, F. G.** (2011). *Gas Chromatography and Mass Spectrometry: A Practical Guide*, hlm. 18–24, 31–33, 54, 61, 494–495, 497–498 [PDF hlm. 21–27, 34–36, 57, 64, 475–478].
 2. **Agilent Technologies.** *Fundamentals of Gas Chromatography* (Manual G1176-90000), hlm. 12 & 18–23.

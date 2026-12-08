@@ -1,0 +1,105 @@
+<svg class="dark " xmlns="http://www.w3.org/2000/svg" viewBox="0 0 703.2 402" width="703.2" height="402" id="ma3c890__root" data-diagram-type="ascii">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-note .m-shape{fill:var(--m-note-fill);stroke:var(--m-note-stroke);stroke-width:1px}.mercat .m-note .m-label{fill:var(--m-note-text)}.mercat .t-label{font-size:13px;font-weight:500}</style>
+  <style data-mercat-style="theme-light">#ma3c890__root{--m-bg:#ffffff;--m-text:#1f1f1f;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-note-fill:#fef9e7;--m-note-stroke:#f39c12;--m-note-text:#1f1f1f}</style>
+  <style data-mercat-style="theme-dark">#ma3c890__root.dark{--m-bg:#1f1f1f;--m-text:#e3e3e3;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-note-fill:#69550d;--m-note-stroke:#f39c12;--m-note-text:#e3e3e3}</style>
+  <style data-mercat-style="type">#ma3c890__root .rect-pill{fill:var(--m-bg);stroke:var(--m-node-stroke);stroke-width:1.5px}#ma3c890__root .label-text{fill:var(--m-text);font-size:13px;font-weight:500;white-space:pre}#ma3c890__root .arrow-line,#ma3c890__root .bus-line{fill:none;stroke:var(--m-line);stroke-width:1.5px;stroke-linecap:round;stroke-linejoin:round}#ma3c890__root .annotation-text{fill:var(--m-text);font-size:12px;font-weight:500;white-space:pre}</style>
+  <style data-mercat-style="diagram">#ma3c890__root text{font-family:Google Sans Mono, Roboto Mono, monospace}</style>
+  <g class="mercat mercat-ascii">
+    <defs>
+      <marker id="ma3c890__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node shape inner" id="ma3c890__node__n0" data-role="step">
+      <rect x="17" y="15" width="191.5" height="20" rx="3" ry="3" class="m-shape rect-pill"/>
+      <text x="112.75" y="25" class="m-label t-label label-text" text-anchor="middle">Rantai Polimer Atas</text>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__a5__pt__0" data-role="connector">
+      <line x1="142.5" y1="201" x2="118.35" y2="201" class="m-path arrow-line" marker-end="url(#ma3c890__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__a10__pt__0" data-role="connector">
+      <line x1="244.5" y1="333" x2="220.35" y2="333" class="m-path arrow-line" marker-end="url(#ma3c890__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__pt__a11__0" data-role="connector">
+      <line x1="19.25" y1="374.5" x2="172.25" y2="374.5" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__pt__a11__1" data-role="connector">
+      <line x1="19.25" y1="379.5" x2="172.25" y2="379.5" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__a11__pt__0" data-role="connector">
+      <line x1="214.75" y1="374.5" x2="367.75" y2="374.5" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__a11__pt__1" data-role="connector">
+      <line x1="214.75" y1="379.5" x2="367.75" y2="379.5" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__a12__pt__0" data-role="connector">
+      <line x1="414.5" y1="377" x2="390.35" y2="377" class="m-path arrow-line" marker-end="url(#ma3c890__mk-arrow)"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__pt__a3__0" data-role="connector">
+      <line x1="87.25" y1="146" x2="87.25" y2="168" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__a3__a6__0" data-role="connector">
+      <line x1="87.25" y1="190" x2="87.25" y2="212" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__a6__a7__0" data-role="connector">
+      <line x1="87.25" y1="234" x2="87.25" y2="256" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__pt__a8__0" data-role="connector">
+      <line x1="87.25" y1="300" x2="87.25" y2="322" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__n0__a1__0" data-role="connector">
+      <line x1="189.25" y1="35" x2="189.25" y2="39.6" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__a1__pt__0" data-role="connector">
+      <line x1="189.25" y1="54.4" x2="189.25" y2="91" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__pt__a4__0" data-role="connector">
+      <line x1="189.25" y1="146" x2="189.25" y2="168" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__pt__a9__0" data-role="connector">
+      <line x1="189.25" y1="300" x2="189.25" y2="322" class="m-path bus-line"/>
+    </g>
+    <g class="m-edge" id="ma3c890__edge__a9__a11__0" data-role="connector">
+      <line x1="189.25" y1="344" x2="189.25" y2="366" class="m-path bus-line"/>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a0" data-role="annotation">
+      <text x="74.5" y="47" class="m-label t-label annotation-text" text-anchor="start">CH3</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a1" data-role="annotation">
+      <text x="176.5" y="47" class="m-label t-label annotation-text" text-anchor="start">C6H5 (Fenil ~5%)</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a2" data-role="annotation">
+      <text x="15" y="113" class="m-label t-label annotation-text" text-anchor="start">... — Si — O — Si — O — Si — ...</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a3" data-role="annotation">
+      <text x="74.5" y="179" class="m-label t-label annotation-text" text-anchor="start">CH2</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a4" data-role="annotation">
+      <text x="176.5" y="179" class="m-label t-label annotation-text" text-anchor="start">CH3</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a5" data-role="annotation">
+      <text x="151" y="201" class="m-label t-label annotation-text" text-anchor="start">(1) Cross-linking (jembatan etilen antar-rantai polimer)</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a6" data-role="annotation">
+      <text x="74.5" y="223" class="m-label t-label annotation-text" text-anchor="start">CH2</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a7" data-role="annotation">
+      <text x="15" y="267" class="m-label t-label annotation-text" text-anchor="start">... — Si — O — Si — O — Si — ...</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a8" data-role="annotation">
+      <text x="74.5" y="333" class="m-label t-label annotation-text" text-anchor="start">CH3</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a9" data-role="annotation">
+      <text x="185" y="333" class="m-label t-label annotation-text" text-anchor="start">O</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a10" data-role="annotation">
+      <text x="253" y="333" class="m-label t-label annotation-text" text-anchor="start">(2) Surface Bonding (ikatan kovalen Si-O-Si ke dinding)</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a11" data-role="annotation">
+      <text x="185" y="377" class="m-label t-label annotation-text" text-anchor="start">Si</text>
+    </g>
+    <g class="m-node m-note" id="ma3c890__note__a12" data-role="annotation">
+      <text x="423" y="377" class="m-label t-label annotation-text" text-anchor="start">Dinding Tabung Fused Silica (SiO2)</text>
+    </g>
+  </g>
+</svg>

@@ -39,9 +39,9 @@ related:
 ## 2. Pemeliharaan Bagian Depan: Inlet 8890 & Kepala Kolom (Tonggak 3.1)
 
 1. **Septum Inlet:**
-   * **Interval & Gejala Aus:** Ganti rutin tiap **$50\text{--}100$ injeksi** (*Sparkman dkk., 2011, hlm. 140*). Tanda septum mulai jebol/bocor: tekanan kepala kolom turun, waktu retensi bergeser, dan muncul *ghost peaks* siloksan ($m/z\ 73, 207, 281\dots$) atau partikel septum menyumbat jarum *syringe* (*hlm. 496, 498*). Jika septum cepat tercabik, periksa apakah ujung jarum *autosampler* bengkok atau cacat (*burr*, *hlm. 32, 498*).
+   * **Interval & Gejala Aus:** Ganti rutin tiap **$50\text{--}100$ injeksi** (*Sparkman dkk., 2011, hlm. 140*). Tanda septum mulai jebol/bocor: tekanan kepala kolom turun, waktu retensi bergeser, dan muncul *ghost peaks* siloksan ($m/z\ 73, 207, 281\dots$) atau partikel septum menyumbat jarum *syringe* (*hlm. 31, 497*). Jika septum cepat tercabik, periksa apakah ujung jarum *autosampler* bengkok atau cacat (*burr*, *hlm. 32, 497*).
 2. **Penggantian & Pembersihan *Liner*:**
-   * Ganti *liner* saat muncul aktivitas/ekor pada puncak polar di mode *splitless*, atau *ghost peak* persisten setelah *blank run* (*Sparkman dkk., 2011, hlm. 496, 498*).
+   * Ganti *liner* saat muncul aktivitas/ekor pada puncak polar di mode *splitless*, atau *ghost peak* persisten setelah *blank run* (*Sparkman dkk., 2011, hlm. 497–498*).
    * **Aturan Sarung Tangan:** Jangan pernah menyentuh bagian dalam *liner* (atau bagian vakum mana pun) dengan tangan telanjang—lemak kulit dan losion meninggalkan puncak kuat **squalene ($m/z\ 69, 81$)** dan deret hidrokarbon berjarak $14\ m/z$ (*hlm. 505–506, 513–514*).
 3. ***Column Trimming* (Pemotongan Kepala Kolom):**
    * Jika senyawa polar masih berekor (*tailing*) **bahkan saat disuntikkan dalam mode Split** (artinya masalahnya sudah bergeser dari *liner* ke awal kolom yang terkontaminasi matriks kotor), potong beberapa sentimeter hingga $\sim 0{,}5\text{ m}$ dari ujung depan kolom (*Sparkman dkk., 2011, hlm. 497–498*).
@@ -66,7 +66,7 @@ related:
    * Gosok permukaan logam kusam/berkerak secara manual memakai pasta air–bubuk aluminium oksida ($\text{Al}_2\text{O}_3$) *micron-grade* tanpa alat berputar bermotor agar tidak menggores dimensi presisi logam (*hlm. 508*).
    * Bilas tuntas sisa pasta $\text{Al}_2\text{O}_3$ dengan air deionisasi (*DI water*), lalu lanjutkan sonikasi berurutan di gelas beker kaca bersih dengan pelarut *reagent-grade*:  
      $$\text{DI Water (bilas tuntas)} \longrightarrow \text{Methanol} \longrightarrow \text{Acetone} \longrightarrow \text{Hexane}$$
-     *(sesuai materi pelatihan `GC-MS_INTENS` 2025: DI water 3–5 menit $\to$ Acetone 3–5 menit $\to$ Methanol 3–5 menit, lalu dikeringkan sempurna di oven $\ge 120^\circ\text{C}$ sebelum dirakit ulang, *Sparkman dkk., 2011, hlm. 508*)*.
+     *(urutan 4 pelarut di atas berasal dari [[gc-ms-learning-roadmap]] `[General Concept / Page Unverified]`; Sparkman dkk., 2011, hlm. 508 hanya menyebut bilas air DI, sonikasi pelarut berair/organik, dan pengeringan oven $\ge 120^\circ\text{C}$, sedangkan materi pelatihan `GC-MS_INTENS` 2025 mencantumkan urutan: DI water 3–5 menit $\to$ Acetone 3–5 menit $\to$ Methanol 3–5 menit).*
 
 > [!WARNING]
 > **Jebakan Botol Semprot Plastik (*Squeeze Bottle Trap*)**  
@@ -85,6 +85,6 @@ related:
 ---
 
 ## 5. Referensi Terverifikasi
-1. **Sparkman, O. D., Penton, Z. E., & Kitson, F. G.** (2011). *Gas Chromatography and Mass Spectrometry: A Practical Guide*, hlm. 32, 105, 107, 140, 494, 496–498, 503–508, 513–514 [PDF hlm. 35, 107, 109, 142, 475, 477–479, 483–488, 493–494].
+1. **Sparkman, O. D., Penton, Z. E., & Kitson, F. G.** (2011). *Gas Chromatography and Mass Spectrometry: A Practical Guide*, hlm. 31–32, 105, 107, 140, 494, 497–498, 503–508, 513–514 [PDF hlm. 34–35, 107, 109, 142, 475, 477–478, 483–488, 493–494].
 2. **BRIN LKLKM.** *IK-BRIN-LKLKM-KM-017 Perawatan Alat GC Agilent 7890B tandem MSD 5977 A* (hierarki diagnostik vial kosong $\to$ *vacuum bake-out* $200^\circ\text{C}$ $\to$ ambang penurunan *test mix* $> 50\%$ sebelum cuci *source*, perawatan ferrule & filamen).
 3. **Integrasi Institute** (2025). *GC-MS_INTENS_15 Februari 2025.ppt* (urutan sonikasi pembersihan *ion source*: DI water, acetone, methanol 3–5 menit).
