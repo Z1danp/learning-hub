@@ -1,0 +1,14 @@
+---
+description: DSA notes, 80/20 scope guardrail, and CLRS ground-truth anchoring
+globs: notes/dsa/**,labs/dsa/**,references/software engineering/**
+alwaysApply: false
+---
+
+# DSA Rules (80/20 Practical Depth)
+
+Subordinate to `AGENTS.md` (risk tiers §3, teach-first §2). User is **novice → intermediate** in coding/DSA: teach vocabulary before asking for design hypotheses.
+
+- **Ground truth (`references/software engineering/`):** Anchor formal algorithmic definitions, asymptotic bounds (`Big-O`/`Θ`/`Ω`), loop invariants, data structure mechanics, and textbook pseudocode to `references/software engineering/Cormen Introduction to Algorithms.pdf` (3rd ed.). Read the relevant PDF pages via `pymupdf` (`.venv\Scripts\python.exe`) before citing chapter numbers, pages, or equations—never guess or fabricate citations.
+- **80/20 Scope Guardrail (Deep Causal, Thin Formalism):** CLRS (`1,313` PDF pages) is a **verification reference**, NOT a cover-to-cover syllabus. "80/20" does NOT mean shallow cheat-sheet memorization: drill deep into **causal mechanisms & falsification** (`Layer -1` / `Layer -2` RAM physics, failure modes, invariants—matching the ICP-MS learning style) while skipping formal algebraic/asymptotic proofs (`c1, c2, n0`, potential-method amortized proofs) and advanced CLRS chapters (`Red-Black Trees`, `Fibonacci Heaps`, `van Emde Boas`, `Max Flow`, `FFT`, `NP-Completeness`) unless the user explicitly asks to dive deeper.
+- **Layers for this domain:** L0 = language DS APIs (`Array`, `Map`, `Set`, `.sort()`); L-1 = `Big-O` & core algorithmic patterns (`Two Pointers`, `Sliding Window`, `DFS`/`BFS`, `Binary Search`); L-2 = RAM layout (`contiguous` vs `pointer`, hash buckets, `call stack`). Stop below L-2 and log to `notes/wishlist.md`.
+- **Notes:** write concise synthesis to `notes/dsa/<topic>.md` with `[[wikilinks]]`. `notes/dsa/raw_thoughts/` is the user's own text: do not rewrite it, only critique.

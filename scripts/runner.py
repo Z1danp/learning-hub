@@ -44,7 +44,7 @@ def run_test(test_path: str):
         sys.exit(1)
 
 def create_note(domain: str, title: str):
-    valid_domains = ["cheminformatics", "webdev", "hybrid_apps", "analytical_chemistry"]
+    valid_domains = ["cheminformatics", "webdev", "hybrid_apps", "analytical_chemistry", "dsa"]
     if domain not in valid_domains:
         print(f"[ERROR] Domain harus salah satu dari: {valid_domains}")
         sys.exit(1)
@@ -69,7 +69,7 @@ def create_note(domain: str, title: str):
     print(f"[SUCCESS] Catatan baru berhasil dibuat: {note_path}")
 
 def create_lab(domain: str, lab_name: str):
-    valid_domains = ["cheminformatics", "webdev", "fullstack_chem_apps", "analytical_chemistry"]
+    valid_domains = ["cheminformatics", "webdev", "fullstack_chem_apps", "analytical_chemistry", "dsa"]
     if domain not in valid_domains:
         print(f"[ERROR] Domain harus salah satu dari: {valid_domains}")
         sys.exit(1)
@@ -105,6 +105,8 @@ if __name__ == '__main__':
         lab_file = lab_dir / "lab.ts"
         test_file = lab_dir / "lab.test.ts"
         tmpl = (ROOT_DIR / "templates" / "web_lab_template.ts").read_text(encoding="utf-8")
+        if domain == "dsa":
+            tmpl = tmpl.replace("Domain: Modern Web Development", "Domain: Data Structures & Algorithms (DSA)")
         lab_file.write_text(tmpl.replace("{{TOPIC}}", lab_name).replace("{{PROBLEM_DESCRIPTION}}", "Jelaskan masalah lab di sini."), encoding="utf-8")
         test_file.write_text("""import { test } from 'node:test';
 import assert from 'node:assert';

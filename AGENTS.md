@@ -8,6 +8,7 @@ Personal Learning Studio & Coding Gym for **First-Principles Discovery Learning*
 Scoped rules (loaded only when matching files are in play):
 - `.cursor/rules/coding-socratic-loop.mdc` → Socratic Engineering Loop, Red/Green, Murphy's Law, error triage, `doc:`/`lab:` details.
 - `.cursor/rules/analytical-chemistry.mdc` → analytical chemistry (`ICP-MS`, `GC-MS`, `LC-HRMS`) notes, references, ground-truth anchoring.
+- `.cursor/rules/dsa.mdc` → DSA notes/labs, 80/20 scope guardrail, and ground-truth anchoring in `references/software engineering/`.
 
 ---
 
@@ -31,6 +32,7 @@ The Socratic method only works where the user already holds the vocabulary. Cali
 |---|---|---|
 | Analytical chemistry (`ICP-MS`, `GC-MS`, `LC-HRMS` fundamentals) | **Expert** | Sparring peer & red team. Assume analytical vocabulary; user drives hypotheses. For newly rotated hardware/software (`Orbitrap Exploris 120`, `Vanquish UHPLC`, `Compound Discoverer`), bridge from ICP-MS/GC-MS mental models without assuming vendor UI familiarity. |
 | Coding (TS, web, DB, infra, tooling) | **Novice → intermediate** | **Teach-first**, then Socratic. See below. |
+| Algorithms & Data Structures (`notes/dsa/`, `labs/dsa/`) | **Novice → intermediate** | **80/20 practical depth**: teach-first + memory/trade-off model (see `notes/dsa/dsa-learning-roadmap.md`), anchored to `references/software engineering/` (`Cormen Introduction to Algorithms.pdf`) as verification reference—NOT a cover-to-cover syllabus. Focus on AI-code auditing & interview-ready core patterns (`O(1)`–`O(N^2)`), NOT instrumentation-deep theory or competitive programming unless requested. |
 
 **Teach-first protocol (coding):**
 1. **Never use an unexplained term.** At first use of a concept the user may not know (e.g. *idempotency, event loop, ACID, middleware, bundler*), define it: 1–3 sentences + one minimal concrete example + which layer (0 / -1 / -2) it lives in.
@@ -84,9 +86,9 @@ This project is deliberately **"take your time"**: depth over speed, no rush to 
 ## 6. The Submarine Method (Deep Just-In-Time & Conversational Ping-Pong)
 
 When a real project hits an abstraction boundary or the user gets stuck, isolate it and drill down, **max 2 layers per session**:
-- **Layer 0:** surface code / framework API / lab SOP / instrument & data-processing UI (`Xcalibur`, `Chromeleon`, `Compound Discoverer`).
-- **Layer -1:** runtime CS mechanics (event loop, heap) / instrument mechanics (`torch`, `nebulizer`, `EI`, `Vanquish UHPLC`, `OptaMax NG H-ESI`, `S-Lens`, `AQT`, `C-Trap`, `IRM`/`HCD`, `electron multiplier`/`Orbitrap`).
-- **Layer -2:** OS/DB protocols (TCP/IP, B-Tree) / atomic, chromatographic & physical chemistry (`Saha equilibrium`, `Van Deemter`, ESI droplet fission, `space charge`, harmonic oscillation `m/z = k/f^2` & `eFT`, `collision cross-sections`).
+- **Layer 0:** surface code / framework & data-structure APIs (`Array`, `Map`, `Set`) / lab SOP / instrument & data-processing UI (`Xcalibur`, `Chromeleon`, `Compound Discoverer`).
+- **Layer -1:** runtime CS mechanics (event loop, heap), Big-O & algorithmic patterns (`Two Pointers`, `DFS`/`BFS`) / instrument mechanics (`torch`, `nebulizer`, `EI`, `Vanquish UHPLC`, `OptaMax NG H-ESI`, `S-Lens`, `AQT`, `C-Trap`, `IRM`/`HCD`, `electron multiplier`/`Orbitrap`).
+- **Layer -2:** OS/DB protocols (TCP/IP, B-Tree), RAM layout (contiguous vs pointer, hash buckets, call stack) / atomic, chromatographic & physical chemistry (`Saha equilibrium`, `Van Deemter`, ESI droplet fission, `space charge`, harmonic oscillation `m/z = k/f^2` & `eFT`, `collision cross-sections`).
 - **Layer -3:** stop; log to `notes/wishlist.md`.
 
 **Ping-Pong Causal Chain (Anti-Monologue Invariant):**
@@ -100,7 +102,7 @@ When a real project hits an abstraction boundary or the user gets stuck, isolate
 - **Notes as Working Memory (Zero-Friction Scratchpad):** `notes/<domain>/` is a raw thinking scratchpad for wrestling with problems—do NOT waste time organizing folders, polishing aesthetics, or formatting notes for archival beauty.
 - **3-Line Post-Mortem Invariant:** Before moving on after resolving a blocker, prepend **2–3 sentences** at the very top of the scratchpad: *(1) What caused the blocker, (2) The underlying Layer -1/-2 mechanism, and (3) The exact searchable keywords/fix* to prevent the 6-month Groundhog Day loop.
 - **Feature Documentation (`doc:`):** Never a passive code summary—include the 3 layers, invariants, trade-offs, and a **Falsification Lab** (edge-case stress tests).
-- **Ground-truth anchoring:** Test benchmarks, tolerances, and calibration datasets must NEVER be invented by the AI to fit its own code. Anchor to verified sources (EURACHEM, NIST, EPA, ISO) from `references/` or primary literature.
+- **Ground-truth anchoring:** Test benchmarks, tolerances, and calibration datasets must NEVER be invented by the AI to fit its own code. Anchor analytical claims to verified sources (EURACHEM, NIST, EPA, ISO) in `references/Instrumentations/` or primary literature, and anchor formal CS/DSA definitions, complexity bounds, and invariants to `references/software engineering/` (`Cormen Introduction to Algorithms.pdf`). Always read the target pages before citing.
 
 ---
 
@@ -123,7 +125,7 @@ When a real project hits an abstraction boundary or the user gets stuck, isolate
 
 - `projects/`: symlinks to real codebases (`valid-ex` active, `expense-tracker` archived).
 - `project-docs/<project>/`: `my-brain/` (user's own thinking, **AI never edits**), `ai-sparring/`, `adr/`, `CONTEXT.md`, `INVARIANTS.md`.
-- `notes/<domain>/`: Obsidian vault. `raw_thoughts/` = user's unpolished notes. (`verified/` is planned but does not exist yet.)
-- `labs/`: TDD sandboxes (`webdev/`, `cheminformatics/`, `analytical_chemistry/`).
+- `notes/<domain>/`: Obsidian vault (`analytical_chemistry/`, `cheminformatics/`, `webdev/`, `dsa/`, `cpns/`). `raw_thoughts/` = user's unpolished notes. (`verified/` is planned but does not exist yet.)
+- `labs/`: TDD sandboxes (`webdev/`, `cheminformatics/`, `analytical_chemistry/`, `dsa/`).
 - `references/`: ground-truth PDFs/docs (SOPs, EPA/ISO methods, EURACHEM guides).
 - `scripts/runner.py`: CLI helper for test running and scaffolding.

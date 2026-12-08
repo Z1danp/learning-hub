@@ -1,6 +1,6 @@
 ---
 title: {{TITLE}}
-domain: {{DOMAIN}} # cheminformatics | webdev | hybrid_apps
+domain: {{DOMAIN}} # cheminformatics | webdev | hybrid_apps | dsa
 tags:
   - concept
   - first-principles

@@ -1,6 +1,6 @@
 ---
 description: Socratic Engineering Loop, Red/Green TDD, Murphy's Law and error-triage rules for coding work
-globs: labs/webdev/**,labs/cheminformatics/**,projects/**,project-docs/**,scripts/**
+globs: labs/webdev/**,labs/cheminformatics/**,labs/dsa/**,projects/**,project-docs/**,scripts/**
 alwaysApply: false
 ---
 

@@ -197,9 +197,9 @@ Status verifikasi mematuhi aturan zero-fabrication `AGENTS.md`:
 
 ## 🎯 Rekomendasi Urutan Belajar & Tautan Catatan Vault
 
-Urutan terbaik untuk masa rotasi magang agar cepat operasional di lab namun tetap kokoh secara *first principles*:
+Urutan **Lab-First** untuk rotasi magang (teknik basah dasar dari GC-MS tidak diulang dari nol; rambu pelarut & matriks khas LC-HRMS langsung menempel di modul UHPLC & H-ESI):
 
-1. **Minggu 1 — Peta Mesin & Keselamatan Operasional:** [[05-exploris-120-ion-path]] → [[08-preventive-maintenance-uhplc-ms]] → [[04-vanquish-uhplc-mechanics]] *(mengenal alur instrumen nyata di depan mata, `Viper`, batas kompatibilitas pelarut, dan flush harian agar aman memegang alat)*.
-2. **Minggu 2 — Fondasi Fisika & Metode Akuisisi:** [[01-h-esi-vs-apci-physics]] → [[02-orbitrap-physics-and-eft]] → [[06-scan-modes-and-duty-cycle]] → [[07-calibration-and-utilities]] *(memahami `m/z = k/f^2`, trade-off resolusi vs kecepatan puncak UHPLC, `AGC`, dan `Dual Mode`)*.
-3. **Minggu 3 — Sampel Nyata & Elusidasi Data:** [[03-sample-prep-ekstrak-vs-isolat]] → [[09-compound-discoverer-workflows]] → [[10-esi-msms-and-seven-golden-rules]] → [[11-schymanski-confidence-levels]] *(mengawal sampel form `8432` dari pengenceran hingga anotasi sah Level 1–5)*.
-4. **Minggu 4 — Stress Test Pemahaman:** [[12-lc-hrms-falsification-lab]] + `teachback: Orbitrap & AGC` *(uji apakah kamu bisa memprediksi kegagalan sebelum menekan tombol Start Sequence)*.
+1. **Minggu 1 — Aman Memegang Alat & Pelarut:** [[04-vanquish-uhplc-mechanics]] → [[08-preventive-maintenance-uhplc-ms]] — menguasai modul aktual `VF-P10-A`/`VF-A10-A`/`VH-C10-A`, kolom `ZORBAX C18 1.8 µm`, kompatibilitas `PEEK`/`Ti`/`UHMW-PE`, `Viper`, serta prosedur `Standby` vs *shutdown* + *flush* harian.
+2. **Minggu 2 — Olah Data & Pagar Bahaya Anotasi:** [[09-compound-discoverer-workflows]] → [[11-schymanski-confidence-levels]] (termasuk bedah kasus `Ekstrak Telang` dari `Falsification Lab`) → [[10-esi-msms-and-seven-golden-rules]] — alur `Chromeleon → Export .raw → Compound Discoverer`, membedakan tebakan `ChemSpider` vs bukti `mzCloud` agar tidak *over-claiming* Level Schymanski.
+3. **Minggu 3 — Fisika Mesin & Optimasi Metode:** [[01-h-esi-vs-apci-physics]] → [[05-exploris-120-ion-path]] → [[02-orbitrap-physics-and-eft]] → [[06-scan-modes-and-duty-cycle]] — termodinamika droplet `H-ESI` & *ion suppression*, optik ion `OptaMax NG → Orbitrap`, `m/z = k/f^2` & `eFT`, serta *trade-off* `120k @ 3 Hz` + `EASY-IC Off` + `ddMS²`.
+4. **Minggu 4 — Kalibrasi, Strategi Matriks/Dilusi Ekstrak Kompleks & Stress Test:** [[07-calibration-and-utilities]] → [[03-sample-prep-ekstrak-vs-isolat]] → [[12-lc-hrms-falsification-lab]] + `teachback: Orbitrap & AGC` — kalibrasi `FlexMix`, strategi pengenceran sampel *unknown* & *clean-up* ekstrak kompleks `Wolfender 2015`, dan uji prediksi kegagalan.
