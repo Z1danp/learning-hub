@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "notes/analytical_chemistry/gc-ms/sample-prep-dan-derivatisasi-gc-ms.md",
+                "file": "notes/analytical_chemistry/lc-hrms/lc-hrms-learning-roadmap.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "sample-prep-dan-derivatisasi-gc-ms"
+              "title": "lc-hrms-learning-roadmap"
             }
           }
         ]
@@ -228,6 +228,14 @@
   },
   "active": "9d8f82922438eaa2",
   "lastOpenFiles": [
+    "references/Instrumentations/LC-HRMS/Kind_Fiehn_2007_Seven_Golden_Rules.pdf",
+    "references/Instrumentations/LC-HRMS/Schymanski_2014_HRMS_Confidence_Levels.pdf",
+    "references/Instrumentations/LC-HRMS/Zubarev_Makarov_2013_Orbitrap_Mass_Spectrometry.pdf",
+    "references/Instrumentations/LC-HRMS/Gross_Mass_Spectrometry_Textbook.pdf",
+    "references/Instrumentations/LC-HRMS/Niessen_Correa_MSMS_Drugs_Pesticides.pdf",
+    "references/Instrumentations/LC-HRMS/Kromidas_HPLC_MS_Handbook_Practitioners.pdf",
+    "references/Instrumentations/LC-HRMS/Wolfender_2015_Metabolite_Profiling_Natural_Extracts.pdf",
+    "notes/analytical_chemistry/gc-ms/sample-prep-dan-derivatisasi-gc-ms.md",
     "notes/analytical_chemistry/gc-ms/inlet-maintenance-dan-column-trimming.md",
     "notes/analytical_chemistry/gc-ms/gc-ms-learning-roadmap.md",
     "notes/analytical_chemistry/gc-ms/hed-dan-electron-multiplier-detector.md",
@@ -245,7 +253,6 @@
     "notes/analytical_chemistry/gc-ms/diagnostik-peak-tailing-dan-baseline-naik.md",
     "notes/analytical_chemistry/gc-ms/air-water-check-dan-autotune-diagnostics.md",
     "notes/analytical_chemistry/gc-ms/split-splitless-solvent-focusing-dan-efek-matriks-pekat.md",
-    "notes/analytical_chemistry/gc-ms/sample-prep-dan-derivatisasi-gc-ms.md",
     "notes/analytical_chemistry/gc-ms/sistem-vakum-dan-transfer-line.md",
     "references/pengumuman-cpns-kemenimipas-ta-2026.pdf",
     "references/PENGUMUMAN PENGADAAN PEGAWAI NEGERI SIPIL DI LINGKUNGAN KEMENTERIAN KELAUTAN DAN PERIKANAN TAHUN ANGGARAN 2026.pdf",
@@ -259,12 +266,6 @@
     "notes/analytical_chemistry/icp-ms/interface-cones-and-vacuum-mechanics.md",
     "notes/analytical_chemistry/icp-ms/icp-ms-interferensi-dan-qcell-ked.md",
     "notes/analytical_chemistry/gc-ms/single-quadrupole-mathieu-mechanics.md",
-    "references/Instrumentations/ICP-MS/~$Raw Data ICP-OES.xlsx",
-    "references/Instrumentations/ICP-MS/~$Olah data ICP-OES.xlsx",
-    "references/Instrumentations/GC-MS/Understanding Mass Spectra_ A Basic Approach_ Smith_Mass Spectra 2e.pdf",
-    "references/Instrumentations/GC-MS/tunning 23102026 (3).pdf",
-    "references/Instrumentations/GC-MS/tunning 19062026 (6).pdf",
-    "references/Instrumentations/GC-MS/Triple Quadropole GC-MS.pdf",
     "ENGINEERING_MANIFESTO.md",
     "notes/project-docs/valid-ex/CONTEXT.md",
     "notes/analytical_chemistry/icp-ms/mekanika-quadrupole-rf-dc.md",

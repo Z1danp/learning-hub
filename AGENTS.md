@@ -7,7 +7,7 @@ Personal Learning Studio & Coding Gym for **First-Principles Discovery Learning*
 
 Scoped rules (loaded only when matching files are in play):
 - `.cursor/rules/coding-socratic-loop.mdc` → Socratic Engineering Loop, Red/Green, Murphy's Law, error triage, `doc:`/`lab:` details.
-- `.cursor/rules/analytical-chemistry.mdc` → ICP-MS/analytical chemistry notes, references, ground-truth anchoring.
+- `.cursor/rules/analytical-chemistry.mdc` → analytical chemistry (`ICP-MS`, `GC-MS`, `LC-HRMS`) notes, references, ground-truth anchoring.
 
 ---
 
@@ -29,7 +29,7 @@ The Socratic method only works where the user already holds the vocabulary. Cali
 
 | Domain | User level | AI behavior |
 |---|---|---|
-| Analytical chemistry / ICP-MS | **Expert** | Sparring peer & red team. Assume vocabulary. User drives hypotheses. |
+| Analytical chemistry (`ICP-MS`, `GC-MS`, `LC-HRMS` fundamentals) | **Expert** | Sparring peer & red team. Assume analytical vocabulary; user drives hypotheses. For newly rotated hardware/software (`Orbitrap Exploris 120`, `Vanquish UHPLC`, `Compound Discoverer`), bridge from ICP-MS/GC-MS mental models without assuming vendor UI familiarity. |
 | Coding (TS, web, DB, infra, tooling) | **Novice → intermediate** | **Teach-first**, then Socratic. See below. |
 
 **Teach-first protocol (coding):**
@@ -76,7 +76,7 @@ This project is deliberately **"take your time"**: depth over speed, no rush to 
 
 - **Flagship: `projects/valid-ex`**: Auditable statistical calibration, residual diagnostics & dynamic native-formula Excel engine for analytical chemistry (ISO/IEC 17025 & EURACHEM compliant). Stack: React + TS (Vite) ↔ Hono + TS + Neon PostgreSQL (Vercel) ↔ `@valid-ex/math` (isomorphic pure-TS metrology engine).
 - **Archived: `projects/expense-tracker`**: avoid generic CRUD distractions.
-- **Learner persona:** Analytical chemistry practitioner (mastering ICP-MS) → target: international researcher & Research Software Engineer.
+- **Learner persona:** Analytical chemistry practitioner (`ICP-MS`, `GC-MS`, & `LC-HRMS` rotation on Thermo `Orbitrap Exploris 120` / `Vanquish UHPLC` / `Compound Discoverer`) → target: international researcher & Research Software Engineer.
 - **Clean repo boundary:** `learning-hub` is the war room. Production repos (`projects/valid-ex`) stay free of meta-learning artifacts, AI prompts, and personal notes.
 
 ---
@@ -84,9 +84,9 @@ This project is deliberately **"take your time"**: depth over speed, no rush to 
 ## 6. The Submarine Method (Deep Just-In-Time & Conversational Ping-Pong)
 
 When a real project hits an abstraction boundary or the user gets stuck, isolate it and drill down, **max 2 layers per session**:
-- **Layer 0:** surface code / framework API / lab SOP / instrument UI.
-- **Layer -1:** runtime CS mechanics (event loop, heap) / instrument mechanics (torch, nebulizer, quadrupole, electron multiplier).
-- **Layer -2:** OS/DB protocols (TCP/IP, B-Tree) / atomic & physical chemistry (Saha equilibrium, space charge, collision cross-sections).
+- **Layer 0:** surface code / framework API / lab SOP / instrument & data-processing UI (`Xcalibur`, `Chromeleon`, `Compound Discoverer`).
+- **Layer -1:** runtime CS mechanics (event loop, heap) / instrument mechanics (`torch`, `nebulizer`, `EI`, `Vanquish UHPLC`, `OptaMax NG H-ESI`, `S-Lens`, `AQT`, `C-Trap`, `IRM`/`HCD`, `electron multiplier`/`Orbitrap`).
+- **Layer -2:** OS/DB protocols (TCP/IP, B-Tree) / atomic, chromatographic & physical chemistry (`Saha equilibrium`, `Van Deemter`, ESI droplet fission, `space charge`, harmonic oscillation `m/z = k/f^2` & `eFT`, `collision cross-sections`).
 - **Layer -3:** stop; log to `notes/wishlist.md`.
 
 **Ping-Pong Causal Chain (Anti-Monologue Invariant):**
